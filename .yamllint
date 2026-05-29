@@ -1,0 +1,12 @@
+---
+# yamllint configuration tuned for GitHub Actions workflows.
+extends: default
+
+rules:
+  # Workflow files conventionally omit the `---` document start.
+  document-start: disable
+  # Embedded shell/JS in `run:` blocks routinely exceeds 80 columns.
+  line-length: disable
+  # Allow the GitHub Actions `on:` key without quoting.
+  truthy:
+    check-keys: false

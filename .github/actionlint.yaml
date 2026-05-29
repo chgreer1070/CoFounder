@@ -1,0 +1,10 @@
+# Custom labels for the self-hosted runners that execute database migration
+# jobs. Declaring them here lets actionlint validate `runs-on` without
+# reporting unknown-label warnings.
+self-hosted-runner:
+  labels:
+    - superoptimizers
+    - preview-db-branch
+    - lint-migrations
+    - staging-db-migration
+    - prod-db-migration
